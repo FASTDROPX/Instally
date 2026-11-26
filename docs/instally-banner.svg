@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="320" viewBox="0 0 1080 320" role="img" aria-labelledby="title desc">
+  <title id="title">Instally</title>
+  <desc id="desc">An Android package installer. A rounded download mark and a card with a wavy progress line.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1080" height="320" rx="34"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="#121b24" d="M0 0h1080v320H0z"/>
+    <path fill="#192c3d" d="M594 320C675 293 699 197 823 169c98-22 169-40 257-114v265Z"/>
+    <path fill="#21384d" d="M710 320c77-33 113-90 186-102 59-9 119-16 184-62v164Z"/>
+    <rect x="66" y="62" width="64" height="64" rx="22" fill="#a8d3ff"/>
+    <path fill="#193749" fill-rule="evenodd" d="M87 77h22q8 0 8 8v18q0 8-8 8H87q-8 0-8-8V85q0-8 8-8Zm9 8a2 2 0 0 1 4 0v10l4-4a2 2 0 0 1 3 3l-8 8a2 2 0 0 1-3 0l-8-8a2 2 0 0 1 3-3l5 4Z"/>
+    <text x="63" y="198" fill="#eff6fc" font-family="Arial,sans-serif" font-size="73" font-weight="700">Instally</text>
+    <text x="68" y="246" fill="#b8c9d9" font-family="Arial,sans-serif" font-size="23">Local package installer for Android</text>
+    <g transform="rotate(-7 809 160)">
+      <rect x="642" y="79" width="302" height="161" rx="43" fill="#38536a"/>
+      <rect x="662" y="100" width="302" height="161" rx="43" fill="#d5ebff"/>
+      <rect x="688" y="127" width="65" height="65" rx="21" fill="#9dc9f6"/>
+      <path fill="#1b435d" fill-rule="evenodd" d="M719 140q2-1 4 0l16 9q2 1 2 4v16q0 2-2 4l-16 9q-2 1-4 0l-16-9q-2-1-2-4v-16q0-3 2-4Zm-13 13a1.5 1.5 0 0 0 0 3l13 7v14a1.5 1.5 0 0 0 3 0v-14l14-7a1.5 1.5 0 0 0-2-2l-13 7Z"/>
+      <text x="775" y="169" fill="#193749" font-family="Arial,sans-serif" font-size="28" font-weight="700">APK</text>
+      <path d="M688 220c13-16 24 16 36 0s24 16 36 0 24 16 36 0 24 16 36 0" fill="none" stroke="#366c99" stroke-width="7" stroke-linecap="round"/>
+      <path d="M851 220h84" fill="none" stroke="#a6c5e0" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <circle cx="1004" cy="65" r="12" fill="none" stroke="#829fc4" stroke-width="3"/>
+    <circle cx="986" cy="114" r="6" fill="#a8d3ff"/>
+    <circle cx="609" cy="222" r="9" fill="none" stroke="#6d96bf" stroke-width="3"/>
+  </g>
+</svg>

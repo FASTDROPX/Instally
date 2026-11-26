@@ -1,0 +1,7 @@
+<resources>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F9FAF3</item>
+        <item name="android:colorAccent">#315B3E</item>
+    </style>
+    <string name="app_name">Instally</string>
+</resources>
